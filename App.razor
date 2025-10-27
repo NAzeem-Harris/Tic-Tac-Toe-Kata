@@ -1,0 +1,8 @@
+﻿<Router AppAssembly="@typeof(App).Assembly">
+    <Found Context="routeData">
+        <RouteView RouteData="@routeData" DefaultLayout="@typeof(EmptyLayout)" />
+    </Found>
+    <NotFound>
+        <Pages.TicTacToe />
+    </NotFound>
+</Router>
